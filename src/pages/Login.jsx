@@ -19,6 +19,7 @@ const Login = () => {
 
   // ✅ Check if user already logged in
   useEffect(() => {
+  
     const user = localStorage.getItem("loggedInUser");
     if (user) {
       setLoggedIn(true);
